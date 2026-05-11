@@ -5,8 +5,6 @@
 import CoreML
 import Foundation
 
-/// Stub input matching the expected 25-symptom feature vector.
-/// Replace with Xcode-generated type when adding SymptomClassifier.mlmodel.
 struct SymptomClassifierInput {
     var fever: Double = 0
     var cough: Double = 0
@@ -35,8 +33,6 @@ struct SymptomClassifierInput {
     var difficulty_swallowing: Double = 0
 }
 
-/// Stub classifier that returns heuristic predictions based on symptom inputs.
-/// Replace with Xcode-generated class when adding SymptomClassifier.mlmodel.
 class SymptomClassifier {
     init(configuration: MLModelConfiguration = MLModelConfiguration()) throws {
         // Stub: no-op init
